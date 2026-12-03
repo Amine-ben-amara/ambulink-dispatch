@@ -1,0 +1,134 @@
+{
+    "project": "AmbuLink ING-01 - fictional dispatch simulation",
+    "algorithm": "Priority-ordered greedy earliest-arrival assignment",
+    "assumptions": {
+        "average_speed_kmh": 40,
+        "road_factor": 1.25,
+        "coordinates": "Fictional",
+        "call_arrival_model": "All 10 calls are known at simulation start"
+    },
+    "total_ambulances": 5,
+    "total_calls": 10,
+    "assignments": [
+        {
+            "call_id": "CALL-01",
+            "ambulance_id": "AMB-01",
+            "priority": 1,
+            "priority_label": "Critical",
+            "distance_km": 1.049,
+            "travel_time_min": 1.97,
+            "departure_time_min": 0.0,
+            "estimated_arrival_min": 1.97,
+            "service_duration_min": 25,
+            "ambulance_available_again_min": 26.97
+        },
+        {
+            "call_id": "CALL-03",
+            "ambulance_id": "AMB-03",
+            "priority": 1,
+            "priority_label": "Critical",
+            "distance_km": 0.599,
+            "travel_time_min": 1.12,
+            "departure_time_min": 0.0,
+            "estimated_arrival_min": 1.12,
+            "service_duration_min": 30,
+            "ambulance_available_again_min": 31.12
+        },
+        {
+            "call_id": "CALL-06",
+            "ambulance_id": "AMB-04",
+            "priority": 1,
+            "priority_label": "Critical",
+            "distance_km": 0.599,
+            "travel_time_min": 1.12,
+            "departure_time_min": 0.0,
+            "estimated_arrival_min": 1.12,
+            "service_duration_min": 25,
+            "ambulance_available_again_min": 26.12
+        },
+        {
+            "call_id": "CALL-09",
+            "ambulance_id": "AMB-02",
+            "priority": 1,
+            "priority_label": "Critical",
+            "distance_km": 3.382,
+            "travel_time_min": 6.34,
+            "departure_time_min": 0.0,
+            "estimated_arrival_min": 6.34,
+            "service_duration_min": 30,
+            "ambulance_available_again_min": 36.34
+        },
+        {
+            "call_id": "CALL-02",
+            "ambulance_id": "AMB-05",
+            "priority": 2,
+            "priority_label": "High",
+            "distance_km": 2.789,
+            "travel_time_min": 5.23,
+            "departure_time_min": 0.0,
+            "estimated_arrival_min": 5.23,
+            "service_duration_min": 20,
+            "ambulance_available_again_min": 25.23
+        },
+        {
+            "call_id": "CALL-05",
+            "ambulance_id": "AMB-05",
+            "priority": 2,
+            "priority_label": "High",
+            "distance_km": 3.163,
+            "travel_time_min": 5.93,
+            "departure_time_min": 25.23,
+            "estimated_arrival_min": 31.16,
+            "service_duration_min": 20,
+            "ambulance_available_again_min": 51.16
+        },
+        {
+            "call_id": "CALL-07",
+            "ambulance_id": "AMB-04",
+            "priority": 2,
+            "priority_label": "High",
+            "distance_km": 3.053,
+            "travel_time_min": 5.72,
+            "departure_time_min": 26.12,
+            "estimated_arrival_min": 31.85,
+            "service_duration_min": 20,
+            "ambulance_available_again_min": 51.85
+        },
+        {
+            "call_id": "CALL-10",
+            "ambulance_id": "AMB-01",
+            "priority": 2,
+            "priority_label": "High",
+            "distance_km": 1.357,
+            "travel_time_min": 2.54,
+            "departure_time_min": 26.97,
+            "estimated_arrival_min": 29.51,
+            "service_duration_min": 20,
+            "ambulance_available_again_min": 49.51
+        },
+        {
+            "call_id": "CALL-04",
+            "ambulance_id": "AMB-03",
+            "priority": 3,
+            "priority_label": "Moderate",
+            "distance_km": 2.395,
+            "travel_time_min": 4.49,
+            "departure_time_min": 31.12,
+            "estimated_arrival_min": 35.61,
+            "service_duration_min": 15,
+            "ambulance_available_again_min": 50.61
+        },
+        {
+            "call_id": "CALL-08",
+            "ambulance_id": "AMB-02",
+            "priority": 3,
+            "priority_label": "Moderate",
+            "distance_km": 2.652,
+            "travel_time_min": 4.97,
+            "departure_time_min": 36.34,
+            "estimated_arrival_min": 41.31,
+            "service_duration_min": 15,
+            "ambulance_available_again_min": 56.31
+        }
+    ]
+}
